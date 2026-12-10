@@ -25,7 +25,9 @@ from blog_posts import POSTS
 ROADMAP_LASTMOD = "2026-09-28"
 # Laterwise, a second app from the same developer, has its own English-only
 # marketing, support and privacy pages under /laterwise/.
-LATERWISE_LASTMOD = "2026-10-14"
+# Each page's own date: the privacy page changed on Dec 10 (Crossref), and all three gained the
+# Blog link that day.
+LATERWISE_LASTMOD = "2026-12-10"
 ENGLISH_ONLY_PAGES = [
     ("roadmap/", "weekly", "0.6", ROADMAP_LASTMOD),
     ("laterwise/", "weekly", "0.8", LATERWISE_LASTMOD),
@@ -68,6 +70,9 @@ def build():
             f"    <priority>{prio}</priority>\n"
             "  </url>"
         )
+    # The Laterwise blog, in English, Chinese, Japanese and German, with hreflang alternates.
+    from render_laterwise_blog import sitemap_entries
+    entries += sitemap_entries()
     body = "\n".join(entries)
     xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'

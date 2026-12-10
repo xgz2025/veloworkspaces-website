@@ -519,13 +519,13 @@
   </url>
   <url>
     <loc>https://www.veloworkspaces.com/laterwise/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.veloworkspaces.com/laterwise/support/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1008,5 +1008,181 @@
     <lastmod>2026-09-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/zh-hans/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/how-to-read-what-you-save/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/how-to-read-what-you-save/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/zh-hans/how-to-read-what-you-save/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/how-to-read-what-you-save/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/ja/how-to-read-what-you-save/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/how-to-read-what-you-save/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/de/how-to-read-what-you-save/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/how-to-read-what-you-save/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/how-to-read-what-you-save/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/30-day-rule-big-purchases/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/30-day-rule-big-purchases/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/zh-hans/30-day-rule-big-purchases/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/30-day-rule-big-purchases/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/ja/30-day-rule-big-purchases/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/30-day-rule-big-purchases/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/de/30-day-rule-big-purchases/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/30-day-rule-big-purchases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/30-day-rule-big-purchases/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/kyoto-weekend-what-to-book-early/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/kyoto-weekend-what-to-book-early/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/zh-hans/kyoto-weekend-what-to-book-early/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/kyoto-weekend-what-to-book-early/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/ja/kyoto-weekend-what-to-book-early/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/kyoto-weekend-what-to-book-early/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.veloworkspaces.com/laterwise/blog/de/kyoto-weekend-what-to-book-early/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.veloworkspaces.com/laterwise/blog/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.veloworkspaces.com/laterwise/blog/zh-hans/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.veloworkspaces.com/laterwise/blog/ja/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.veloworkspaces.com/laterwise/blog/de/kyoto-weekend-what-to-book-early/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.veloworkspaces.com/laterwise/blog/kyoto-weekend-what-to-book-early/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
