@@ -24,6 +24,7 @@ SCRIPTS = [
     "render_support.py",
     "render_404.py",
     "render_blog.py",
+    "render_laterwise_blog.py",
     "gen_sitemap.py",
 ]
 

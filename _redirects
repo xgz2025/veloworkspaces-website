@@ -31,3 +31,9 @@
 /nextmark/ /laterwise/ 301
 /nextmark/* /laterwise/:splat 301
 /assets/nextmark/* /assets/laterwise/:splat 301
+
+# A cut-off link to this article, posted on another site, reached Google
+# (Search Console: "Not found (404)"). Nothing on this site links to it; the
+# redirect sends anyone who follows it, and Google, to the article.
+/blog/arm-virtualization-per /blog/arm-virtualization-performance/ 301
+/blog/arm-virtualization-per/ /blog/arm-virtualization-performance/ 301
