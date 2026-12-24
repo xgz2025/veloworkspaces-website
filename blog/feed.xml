@@ -6,7 +6,7 @@
   <atom:link href="https://www.veloworkspaces.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Guides to running Linux VMs on Apple silicon Macs: cloud images, automatic installs, local AI agents, Rosetta, benchmarks and honest comparisons.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 02 Oct 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0000</lastBuildDate>
   <item>
     <title>Why Fedora&#x27;s ARM ISO Won&#x27;t Boot in Apple Virtualization</title>
     <link>https://www.veloworkspaces.com/blog/fedora-arm-iso-wont-boot-apple-virtualization/</link>
@@ -111,6 +111,20 @@
     <guid isPermaLink="true">https://www.veloworkspaces.com/blog/migrating-to-velo-workspaces/</guid>
     <pubDate>Wed, 23 Sep 2026 12:00:00 +0000</pubDate>
     <description>Move an existing Linux VM to Velo Workspaces: UTM&#x27;s QCOW2 disks import directly since 1.2; Fusion and Parallels disks convert with one qemu-img command.</description>
+  </item>
+  <item>
+    <title>Apple Containers vs. Linux VMs on a Mac: What&#x27;s Different?</title>
+    <link>https://www.veloworkspaces.com/blog/apple-containers-vs-linux-vms/</link>
+    <guid isPermaLink="true">https://www.veloworkspaces.com/blog/apple-containers-vs-linux-vms/</guid>
+    <pubDate>Tue, 22 Sep 2026 12:00:00 +0000</pubDate>
+    <description>Apple&#x27;s container tool gives every container its own lightweight VM. How that differs from a full Linux VM workspace on a Mac, and when to use each one.</description>
+  </item>
+  <item>
+    <title>Apple Containers vs. Docker Desktop vs. OrbStack (2026)</title>
+    <link>https://www.veloworkspaces.com/blog/apple-containers-vs-docker-vs-orbstack/</link>
+    <guid isPermaLink="true">https://www.veloworkspaces.com/blog/apple-containers-vs-docker-vs-orbstack/</guid>
+    <pubDate>Tue, 22 Sep 2026 12:00:00 +0000</pubDate>
+    <description>Apple&#x27;s container tool, Docker Desktop and OrbStack compared on a Mac: isolation, speed, licensing, Compose and Kubernetes support, and which to pick.</description>
   </item>
   <item>
     <title>NixOS on Apple Silicon: Install NixOS in a VM on a Mac</title>
@@ -379,25 +393,25 @@
     <description>What decides how fast a Linux VM on a Mac is ready: EFI boot, a cloud image&#x27;s first boot versus an install, later boots, and restoring saved state.</description>
   </item>
   <item>
-    <title>Apple Containers vs. Linux VMs on a Mac: What&#x27;s Different?</title>
-    <link>https://www.veloworkspaces.com/blog/apple-containers-vs-linux-vms/</link>
-    <guid isPermaLink="true">https://www.veloworkspaces.com/blog/apple-containers-vs-linux-vms/</guid>
-    <pubDate>Tue, 22 Sep 2026 12:00:00 +0000</pubDate>
-    <description>Apple&#x27;s container tool gives every container its own lightweight VM. How that differs from a full Linux VM workspace on a Mac, and when to use each one.</description>
-  </item>
-  <item>
-    <title>Apple Containers vs. Docker Desktop vs. OrbStack (2026)</title>
-    <link>https://www.veloworkspaces.com/blog/apple-containers-vs-docker-vs-orbstack/</link>
-    <guid isPermaLink="true">https://www.veloworkspaces.com/blog/apple-containers-vs-docker-vs-orbstack/</guid>
-    <pubDate>Tue, 22 Sep 2026 12:00:00 +0000</pubDate>
-    <description>Apple&#x27;s container tool, Docker Desktop and OrbStack compared on a Mac: isolation, speed, licensing, Compose and Kubernetes support, and which to pick.</description>
-  </item>
-  <item>
     <title>Local vs. Cloud Development Environments: Real Trade-offs</title>
     <link>https://www.veloworkspaces.com/blog/local-vs-cloud-development-environments/</link>
     <guid isPermaLink="true">https://www.veloworkspaces.com/blog/local-vs-cloud-development-environments/</guid>
     <pubDate>Tue, 22 Sep 2026 12:00:00 +0000</pubDate>
     <description>Local or cloud dev environment? GPU access, offline work, where your data lives, how metered billing shapes habits, and what cloud genuinely does better.</description>
+  </item>
+  <item>
+    <title>Docker Desktop vs. OrbStack vs. a VM on Mac: Which to Use</title>
+    <link>https://www.veloworkspaces.com/blog/velo-vs-docker-desktop-vs-orbstack/</link>
+    <guid isPermaLink="true">https://www.veloworkspaces.com/blog/velo-vs-docker-desktop-vs-orbstack/</guid>
+    <pubDate>Mon, 21 Sep 2026 12:00:00 +0000</pubDate>
+    <description>Docker Desktop and OrbStack run containers on one shared kernel; Velo Workspaces gives each workspace its own VM. Pricing, isolation, and which to use.</description>
+  </item>
+  <item>
+    <title>Velo Workspaces vs. GitHub Codespaces vs. Ona (Gitpod)</title>
+    <link>https://www.veloworkspaces.com/blog/velo-vs-codespaces-vs-ona/</link>
+    <guid isPermaLink="true">https://www.veloworkspaces.com/blog/velo-vs-codespaces-vs-ona/</guid>
+    <pubDate>Mon, 21 Sep 2026 12:00:00 +0000</pubDate>
+    <description>Local VMs on your Mac versus cloud dev environments: pricing, why Codespaces and Ona have no GPU option now, and when cloud is simply the better choice.</description>
   </item>
   <item>
     <title>Arch Linux on Apple Silicon: What Works in a Mac VM</title>
@@ -454,20 +468,6 @@
     <guid isPermaLink="true">https://www.veloworkspaces.com/blog/guest-os-performance-tuning/</guid>
     <pubDate>Mon, 21 Sep 2026 12:00:00 +0000</pubDate>
     <description>Five settings inside a Linux VM on an M-series Mac: the none I/O scheduler, TRIM, zram, ext4 journaling and VirtioFS caching, with their trade-offs.</description>
-  </item>
-  <item>
-    <title>Docker Desktop vs. OrbStack vs. a VM on Mac: Which to Use</title>
-    <link>https://www.veloworkspaces.com/blog/velo-vs-docker-desktop-vs-orbstack/</link>
-    <guid isPermaLink="true">https://www.veloworkspaces.com/blog/velo-vs-docker-desktop-vs-orbstack/</guid>
-    <pubDate>Mon, 21 Sep 2026 12:00:00 +0000</pubDate>
-    <description>Docker Desktop and OrbStack run containers on one shared kernel; Velo Workspaces gives each workspace its own VM. Pricing, isolation, and which to use.</description>
-  </item>
-  <item>
-    <title>Velo Workspaces vs. GitHub Codespaces vs. Ona (Gitpod)</title>
-    <link>https://www.veloworkspaces.com/blog/velo-vs-codespaces-vs-ona/</link>
-    <guid isPermaLink="true">https://www.veloworkspaces.com/blog/velo-vs-codespaces-vs-ona/</guid>
-    <pubDate>Mon, 21 Sep 2026 12:00:00 +0000</pubDate>
-    <description>Local VMs on your Mac versus cloud dev environments: pricing, why Codespaces and Ona have no GPU option now, and when cloud is simply the better choice.</description>
   </item>
   <item>
     <title>Fedora on Apple Silicon: Run a Fedora 44 VM on a Mac</title>

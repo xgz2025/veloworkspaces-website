@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="Apple Containers vs. Linux VMs: What&#x27;s the Difference?">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="article:published_time" content="2026-09-22">
-<meta property="article:modified_time" content="2026-09-28">
+<meta property="article:modified_time" content="2026-12-24">
 <meta property="article:author" content="Gaoliang Luo">
 <script type="application/ld+json">
 {
@@ -33,7 +33,7 @@
       "description": "Apple's container tool gives every container its own lightweight VM. How that differs from a full Linux VM workspace on a Mac, and when to use each one.",
       "image": "https://www.veloworkspaces.com/assets/og/apple-containers-vs-linux-vms.jpg",
       "datePublished": "2026-09-22",
-      "dateModified": "2026-09-28",
+      "dateModified": "2026-12-24",
       "author": {
         "@type": "Person",
         "name": "Gaoliang Luo",
@@ -112,8 +112,18 @@
         <span class="eyebrow">Fundamentals</span>
         <h1>Apple Containers vs. Linux VMs: What's the Difference?</h1>
         <p class="article-lede">The usual container-versus-VM framing, namespaces sharing a kernel against a hypervisor boundary, doesn't quite fit here, because Apple's <code>container</code> tool already gives every container its own lightweight VM. So what's different from a Linux VM workspace? Not the isolation. What each is built for.</p>
-        <p class="article-meta">By Gaoliang Luo · Published <time datetime="2026-09-22">September 22, 2026</time> · Updated <time datetime="2026-09-28">September 28, 2026</time><span class="article-readtime">2 min read</span></p>
+        <p class="article-meta">By Gaoliang Luo · Published <time datetime="2026-09-22">September 22, 2026</time> · Updated <time datetime="2026-12-24">December 24, 2026</time><span class="article-readtime">4 min read</span></p>
       </div>
+      <details class="article-toc">
+        <summary>In this article</summary>
+        <ol>
+          <li><a href="#apple-s-container-briefly-one-micro-vm-per-container"><span>Apple&#x27;s container, briefly: one micro-VM per container</span></a></li>
+          <li><a href="#if-both-are-vms-what-s-different"><span>If both are VMs, what&#x27;s different?</span></a></li>
+          <li><a href="#container-machines-apple-s-persistent-linux-environment"><span>Container machines: Apple&#x27;s persistent Linux environment</span></a></li>
+          <li><a href="#when-to-use-each"><span>When to use each</span></a></li>
+          <li><a href="#use-both"><span>Use both</span></a></li>
+        </ol>
+      </details>
     </div>
   </section>
 
@@ -124,14 +134,20 @@
       <p>That one-VM-per-container design is why "containers share a kernel, VMs don't" breaks down here. Apple's containers already have the hardware isolation of separate VMs, the tier <a href="/blog/ai-agent-security-risks/">the security deep dive</a> gives a full VM rather than a shared-kernel container.</p>
 
       <h2 id="if-both-are-vms-what-s-different">If both are VMs, what's different?</h2>
-      <p>What they're optimized for, not how strongly they isolate. Apple's per-container VM is deliberately minimal and short-lived: a stripped-down kernel for one job, run this image and exit, with start-up speed as the priority. A Linux VM workspace is optimized the other way: a full, general-purpose OS (real Ubuntu, Debian, Fedora or Rocky Linux) with a persistent disk, an interactive shell or desktop, a package manager, SSH and VS Code Remote access, a built-in terminal, a console for when networking breaks, and, where needed, <a href="/blog/ai-bridge-architecture/">a GPU-backed channel to the Mac</a>. Apple's tool doesn't lack those by oversight; they're not its job.</p>
+      <p>What they're optimized for, not how strongly they isolate. Apple's per-container VM is deliberately minimal and short-lived: a stripped-down kernel for one job, run this image and exit, with start-up speed as the priority. A Linux VM workspace is optimized the other way: a full, general-purpose OS (real Ubuntu, Debian, Fedora or Rocky Linux) with a persistent disk, an interactive shell or desktop, a package manager, SSH and VS Code Remote access, a built-in terminal, a console for when networking breaks, and, where needed, <a href="/blog/ai-bridge-architecture/">a GPU-backed channel to the Mac</a>. A regular Apple container doesn't lack those by oversight; they're not its job, though Apple's container machines, below, take on some of them.</p>
+
+      <h2 id="container-machines-apple-s-persistent-linux-environment">Container machines: Apple's persistent Linux environment</h2>
+      <p>Apple's tool also has a second mode, there since 1.0, that goes after much more of a VM workspace's job. A <strong>container machine</strong> (<code>container machine create</code>) is a persistent Linux environment made from any OCI image that has an <code>/sbin/init</code>. It runs the image's init system, so <code>systemctl start postgresql</code> works on an image with systemd, and it keeps its storage until you delete the machine. It's also wired into your Mac: your macOS home folder is mounted read-write at the same path, you're signed in as your own user, and a shell opens in the folder you were in on the Mac.</p>
+      <p>That integration is the trade-off, and <a href="https://github.com/apple/container/blob/main/docs/container-machine.md" target="_blank" rel="noopener">Apple's documentation</a> is blunt about it: a container machine "trades away much of the isolation that makes a regular Apple container safer for running untrusted code." By default it forwards your SSH agent, runs with all Linux capabilities and no masked <code>/proc</code> or <code>/sys</code> paths, and gives your account passwordless sudo, so root inside the machine can write anywhere in your home folder with your permissions. The home mount can be made read-only or turned off, but Apple's advice stands: create container machines only from images you trust.</p>
+      <p>A VM workspace starts from the other end. It sees no folder on your Mac until you pick one to share, and it never gets your SSH agent, which is what you want for <a href="/blog/ai-agent-security-risks/">an AI agent</a> or software you don't trust. A container machine is the closer fit when you trust the code and want your Mac's files on both sides with no setup.</p>
 
       <h2 id="when-to-use-each">When to use each</h2>
       <ul>
         <li><strong>Apple's <code>container</code></strong> when you have an OCI image to run quickly with strong isolation and nothing more: a single service, a build step, a CI job already packaged as a container. Its per-container VMs give you real isolation without a heavier tool.</li>
+        <li><strong>An Apple container machine</strong> when you want a persistent Linux shell on the same files as your Mac, for code you trust: building and testing in Linux on the checkout your Mac editor has open.</li>
         <li><strong>A Linux VM workspace</strong> when you need an environment, not just a place to run one packaged process: installing and configuring software interactively, a working directory that persists between sessions, GUI tools, GPU-backed local inference, or a disposable dev, test or CI environment that isn't shaped like a single image.</li>
       </ul>
-      <p>Where they don't compete at all: Apple's model doesn't give you an interactive session with your own tools installed, a desktop, or state that persists across restarts the way a workspace does. That's not a gap waiting to close; it's a different tool for a different problem.</p>
+      <p>Where they still differ: Apple's regular containers are built to run one packaged process, and its container machines are persistent but deliberately open to your Mac. A VM workspace is the one that's persistent and kept apart from your Mac, with a desktop when you want one.</p>
 
       <h2 id="use-both">Use both</h2>
       <p>A realistic setup uses each for its half of the same workflow: a Linux VM workspace as the development environment, where you write the code, test it interactively and build the image, and Apple's <code>container</code> to run the packaged service or CI step afterwards. One doesn't replace the other; they sit at different points in the same pipeline.</p>

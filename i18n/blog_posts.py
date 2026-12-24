@@ -1094,7 +1094,7 @@ POSTS = [
         "card_summary": "Docker Desktop and OrbStack do the same job well; Velo Workspaces does a different one. Sourced pricing, and the real question underneath: is a shared kernel the boundary you need?",
         "lede": "A different axis from the usual \"which VM app\". Docker Desktop and OrbStack do the same job, running containers on a Mac, and do it well; Velo Workspaces does a different one. The pricing matters, but the real question is whether a shared kernel is the isolation you need.",
         "published": "2026-09-21",
-        "modified": "2026-09-28",
+        "modified": "2026-12-24",
         "trademarks": "Docker and Docker Desktop are trademarks of Docker, Inc. OrbStack is a trademark of Orbital Labs, Inc."
     },
     {
@@ -1108,7 +1108,7 @@ POSTS = [
         "card_summary": "Apple's container tool already runs each container in its own micro-VM, so the difference from a Linux VM workspace isn't isolation. It's what each is built for, and how they fit together.",
         "lede": "The usual container-versus-VM framing, namespaces sharing a kernel against a hypervisor boundary, doesn't quite fit here, because Apple's <code>container</code> tool already gives every container its own lightweight VM. So what's different from a Linux VM workspace? Not the isolation. What each is built for.",
         "published": "2026-09-22",
-        "modified": "2026-09-28",
+        "modified": "2026-12-24",
         "trademarks": ""
     },
     {
@@ -1119,10 +1119,10 @@ POSTS = [
         "h1": "Apple Containers vs. Docker Desktop vs. OrbStack",
         "description": "Apple's container tool, Docker Desktop and OrbStack compared on a Mac: isolation, speed, licensing, Compose and Kubernetes support, and which to pick.",
         "card_title": "Apple Containers vs. Docker Desktop vs. OrbStack (2026)",
-        "card_summary": "Three ways to get a Linux kernel for containers on a Mac: what Apple's per-container VMs get right, what the 1.0 still lacks, where Docker Desktop and OrbStack still win, and which to pick.",
-        "lede": "Not a Velo Workspaces comparison; Apple's tool doesn't compete with what Velo Workspaces does (see <a href=\"/blog/apple-containers-vs-linux-vms/\">Apple Containers vs. Linux VMs</a>). This is about the three real options for running containers on a Mac today, and what's different about the newest.",
+        "card_summary": "Three ways to get a Linux kernel for containers on a Mac: what Apple's per-container VMs get right, what it still lacks, where Docker Desktop and OrbStack still win, and which to pick.",
+        "lede": "Not a Velo Workspaces comparison; for how Apple's tool, its container machines included, compares with a VM workspace, see <a href=\"/blog/apple-containers-vs-linux-vms/\">Apple Containers vs. Linux VMs</a>. This is about the three real options for running containers on a Mac today, and what's different about the newest.",
         "published": "2026-09-22",
-        "modified": "2026-09-28",
+        "modified": "2026-12-24",
         "trademarks": ""
     },
     {
@@ -1136,7 +1136,7 @@ POSTS = [
         "card_summary": "All three pitch disposable, isolated environments. Underneath it's local and flat-rate against cloud and metered, and since 2025, the cloud side has no GPU option at all.",
         "lede": "\"Disposable, isolated dev environment\" is the shared pitch. The honest comparison underneath is local and flat-rate against cloud and metered, and since a 2025 change, the cloud side has no GPU option at all.",
         "published": "2026-09-21",
-        "modified": "2026-09-28",
+        "modified": "2026-12-24",
         "trademarks": "GitHub and GitHub Codespaces are trademarks of GitHub, Inc. Ona and Gitpod are trademarks of Gitpod GmbH."
     },
     {
