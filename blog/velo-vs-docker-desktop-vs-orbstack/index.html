@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="Velo Workspaces vs. Docker Desktop vs. OrbStack: Do You Need a VM, or Is a Container Enough?">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="article:published_time" content="2026-09-21">
-<meta property="article:modified_time" content="2026-09-28">
+<meta property="article:modified_time" content="2026-12-24">
 <meta property="article:author" content="Gaoliang Luo">
 <script type="application/ld+json">
 {
@@ -33,7 +33,7 @@
       "description": "Docker Desktop and OrbStack run containers on one shared kernel; Velo Workspaces gives each workspace its own VM. Pricing, isolation, and which to use.",
       "image": "https://www.veloworkspaces.com/assets/og/velo-vs-docker-desktop-vs-orbstack.jpg",
       "datePublished": "2026-09-21",
-      "dateModified": "2026-09-28",
+      "dateModified": "2026-12-24",
       "author": {
         "@type": "Person",
         "name": "Gaoliang Luo",
@@ -112,7 +112,7 @@
         <span class="eyebrow">Comparison</span>
         <h1>Velo Workspaces vs. Docker Desktop vs. OrbStack: Do You Need a VM, or Is a Container Enough?</h1>
         <p class="article-lede">A different axis from the usual "which VM app". Docker Desktop and OrbStack do the same job, running containers on a Mac, and do it well; Velo Workspaces does a different one. The pricing matters, but the real question is whether a shared kernel is the isolation you need.</p>
-        <p class="article-meta">By Gaoliang Luo · Published <time datetime="2026-09-21">September 21, 2026</time> · Updated <time datetime="2026-09-28">September 28, 2026</time><span class="article-readtime">4 min read</span></p>
+        <p class="article-meta">By Gaoliang Luo · Published <time datetime="2026-09-21">September 21, 2026</time> · Updated <time datetime="2026-12-24">December 24, 2026</time><span class="article-readtime">4 min read</span></p>
       </div>
       <details class="article-toc">
         <summary>In this article</summary>
@@ -166,7 +166,7 @@
       <p>These are different guarantees, not tiers of one. A container uses OS-level isolation, Linux namespaces and cgroups, while sharing the host's kernel with every other container. A VM is a separate system with its own kernel. A namespace boundary is enforced in software by that shared kernel; a hypervisor boundary is enforced by hardware, and hardening like seccomp and AppArmor doesn't fully close that gap. A kernel vulnerability can affect every container on that kernel at once; a problem inside one VM stays there. It's the distinction in the <a href="/blog/ai-agent-security-risks/">security deep dive</a>, where containers and microVMs sit in different rows of the same table. <a href="/blog/vm-vs-container-vs-sandbox/">VM vs. container vs. sandbox on macOS</a> adds macOS's own App Sandbox to the picture.</p>
 
       <h2 id="where-docker-desktop-and-orbstack-sit">Where Docker Desktop and OrbStack sit</h2>
-      <p>Both run containers on top of a single Linux VM on the Mac, since macOS has no Linux kernel of its own for containers to share. Docker Desktop lets you choose the VM backend: Apple's Virtualization framework, QEMU (being phased out on Apple silicon), or Docker's own <strong>Docker VMM</strong>, in public beta as of mid-2026 and aimed at faster container start-up and file I/O. OrbStack built its own optimized VM layer from the ground up, which is part of why it benchmarks faster and lighter than Docker Desktop on the same Mac.</p>
+      <p>Both run containers on top of a single Linux VM on the Mac, since macOS has no Linux kernel of its own for containers to share. On Apple silicon, Docker Desktop lets you choose the VM backend: Apple's Virtualization framework or Docker's own <strong>Docker VMM</strong>, <a href="https://docs.docker.com/desktop/features/vmm/" target="_blank" rel="noopener">generally available</a> since Docker Desktop 4.101 at the end of November 2026 and aimed at faster container start-up and file I/O. OrbStack built its own optimized VM layer from the ground up, which is part of why it benchmarks faster and lighter than Docker Desktop on the same Mac.</p>
       <p>A detail if you've looked at OrbStack's <strong>Linux machines</strong> and assumed each is a separate VM: not quite. A machine feels like one, with its own filesystem and a real init system running normally, but every machine and container in OrbStack shares one kernel. OrbStack's documentation says so directly: machines "are not independent VMs", built to feel like one for most purposes. That's a useful feature, and it's still the container row of the isolation table.</p>
 
       <h2 id="where-velo-workspaces-sits">Where Velo Workspaces sits</h2>

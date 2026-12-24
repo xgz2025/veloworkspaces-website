@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="Velo Workspaces vs. GitHub Codespaces vs. Ona (Formerly Gitpod): Local and Flat-Rate vs. Cloud and Metered">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="article:published_time" content="2026-09-21">
-<meta property="article:modified_time" content="2026-09-28">
+<meta property="article:modified_time" content="2026-12-24">
 <meta property="article:author" content="Gaoliang Luo">
 <script type="application/ld+json">
 {
@@ -33,7 +33,7 @@
       "description": "Local VMs on your Mac versus cloud dev environments: pricing, why Codespaces and Ona have no GPU option now, and when cloud is simply the better choice.",
       "image": "https://www.veloworkspaces.com/assets/og/velo-vs-codespaces-vs-ona.jpg",
       "datePublished": "2026-09-21",
-      "dateModified": "2026-09-28",
+      "dateModified": "2026-12-24",
       "author": {
         "@type": "Person",
         "name": "Gaoliang Luo",
@@ -112,7 +112,7 @@
         <span class="eyebrow">Comparison</span>
         <h1>Velo Workspaces vs. GitHub Codespaces vs. Ona (Formerly Gitpod): Local and Flat-Rate vs. Cloud and Metered</h1>
         <p class="article-lede">"Disposable, isolated dev environment" is the shared pitch. The honest comparison underneath is local and flat-rate against cloud and metered, and since a 2025 change, the cloud side has no GPU option at all.</p>
-        <p class="article-meta">By Gaoliang Luo · Published <time datetime="2026-09-21">September 21, 2026</time> · Updated <time datetime="2026-09-28">September 28, 2026</time><span class="article-readtime">4 min read</span></p>
+        <p class="article-meta">By Gaoliang Luo · Published <time datetime="2026-09-21">September 21, 2026</time> · Updated <time datetime="2026-12-24">December 24, 2026</time><span class="article-readtime">4 min read</span></p>
       </div>
       <details class="article-toc">
         <summary>In this article</summary>
@@ -165,6 +165,7 @@
 
       <h2 id="gitpod-is-now-ona">Gitpod is now Ona</h2>
       <p>If you know Gitpod from an "Open in Gitpod" badge or a pay-as-you-go free tier, that product, Gitpod Classic, closed on October 15, 2025. The company rebranded as <strong>Ona</strong> and refocused on orchestrating AI coding agents at scale rather than being mainly a cloud IDE, moving from hourly billing to credits (Ona Compute Units). Cloud dev environments are still part of the offer, scaling to 32 vCPUs, 128 GB of RAM and 200 GB of disk on Ona-managed AWS infrastructure, but it isn't the product you'd have compared against a few years ago. One carry-over for open-source maintainers: Ona runs an open-source program giving qualifying projects up to $200 a month in free credits.</p>
+      <p><strong>Update, December 2026:</strong> in June 2026 OpenAI <a href="https://openai.com/index/openai-to-acquire-ona/" target="_blank" rel="noopener">announced it would acquire Ona</a>, to bring Ona's cloud execution environments to Codex. The deal needed regulatory approval, and the two companies were to run separately until it closed; I haven't seen it reported as closed. If you're evaluating Ona now, ask what happens to the product and its pricing after the deal.</p>
 
       <h2 id="what-cloud-dev-environments-can-t-do">What cloud dev environments can't do</h2>
       <p>This is architectural, not a pricing tier. A cloud environment runs on someone else's hardware, so there's no equivalent to <a href="/blog/ai-bridge-architecture/">AI Bridge</a>: reaching a model on your own Mac's GPU from inside an isolated sandbox at full speed, with no API bill and no data leaving the machine. It's more specific than "GPUs cost extra". GitHub retired Codespaces' GPU machine type in August 2025 when the underlying Azure GPU VM series was retired, and as of this writing neither Codespaces nor Ona's published plans offer a GPU machine at all. If local-model inference is part of your work, testing an agent or computing embeddings, you can't pay your way into it with either right now.</p>
@@ -178,7 +179,7 @@
       <h2 id="which-to-use">Which to use</h2>
       <ul>
         <li><strong>You need an environment reachable from any device, or effortless onboarding for a team.</strong> Codespaces: deep GitHub integration, prebuilds, nothing to install.</li>
-        <li><strong>You're building enterprise workflows that orchestrate AI coding agents at scale.</strong> That's what Ona is built for now; evaluate it on those terms rather than as a Gitpod Classic replacement.</li>
+        <li><strong>You're building enterprise workflows that orchestrate AI coding agents at scale.</strong> That's what Ona is built for now; evaluate it on those terms rather than as a Gitpod Classic replacement, and with OpenAI's acquisition pending, ask where it's headed.</li>
         <li><strong>You want local-model inference on your own GPU, create and discard environments constantly, and don't want to pay by the hour.</strong> That's what Velo Workspaces is built for.</li>
       </ul>
 
