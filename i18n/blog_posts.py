@@ -183,12 +183,12 @@ POSTS = [
         "eyebrow": "Step-by-step guide",
         "title": "Install NixOS in a VM on an Apple Silicon Mac: Step by Step",
         "h1": "Install NixOS in a VM on an Apple Silicon Mac",
-        "description": "Step by step with screenshots: download the NixOS 26.05 graphical installer in Velo Workspaces, install GNOME with a few clicks, then turn on SSH.",
+        "description": "Step by step with screenshots: download the NixOS 26.11 graphical installer in Velo Workspaces, install GNOME with a few clicks, then turn on SSH.",
         "card_title": "Install NixOS with the Graphical Installer",
-        "card_summary": "NixOS 26.05's GNOME installer from download to desktop in about ten minutes, plus the lines of configuration.nix that turn on SSH.",
+        "card_summary": "NixOS 26.11's GNOME installer from download to desktop in about ten minutes, plus the lines of configuration.nix that turn on SSH.",
         "lede": "NixOS ships a graphical installer for arm64, and it runs well in a Velo Workspaces VM. This guide goes from the download to a GNOME desktop, then turns on SSH the NixOS way, in configuration.nix.",
         "published": "2026-09-29",
-        "modified": "2026-09-29",
+        "modified": "2026-12-24",
         "trademarks": "NixOS is a trademark of the NixOS Foundation.",
         "hero": {
             "src": "/assets/blog/guides/nixos/installer.webp",
@@ -352,7 +352,7 @@ POSTS = [
         "card_summary": "Which Linux distribution fits your work on an M-series Mac, what each one is best at, and which ones Velo Workspaces can set up for you in about a minute.",
         "lede": "There's no single best distribution, just a best fit for what you're doing. This blog has a deep dive on each of these; this is the roundup that points you to the right one, and tells you how much setup each takes in Velo Workspaces 1.2.",
         "published": "2026-09-22",
-        "modified": "2026-09-28",
+        "modified": "2026-12-24",
         "trademarks": ""
     },
     {
@@ -445,12 +445,12 @@ POSTS = [
         "eyebrow": "Guide",
         "title": "NixOS on Apple Silicon: Install NixOS in a VM on a Mac",
         "h1": "Running NixOS on Apple Silicon",
-        "description": "Install NixOS 26.05 or 25.05 on an M-series Mac from the official aarch64 ISO, and how configuration.nix and base images fit together in a VM.",
+        "description": "Install NixOS 26.11 or 26.05 on an M-series Mac from the official aarch64 ISO, and how configuration.nix and base images fit together in a VM.",
         "card_title": "NixOS on Apple Silicon: Install NixOS in a VM on a Mac",
         "card_summary": "NixOS's aarch64 ISOs, in the catalog and bootable on Apple silicon. Installing by hand, getting SSH keys in declaratively, and how configuration.nix and base images answer reproducibility differently.",
         "lede": "NixOS's whole idea is reproducibility: a system described in one declarative file. That makes it an interesting contrast with how this blog usually talks about reproducibility, which is base images and disk clones.",
         "published": "2026-09-22",
-        "modified": "2026-10-02",
+        "modified": "2026-12-24",
         "trademarks": ""
     },
     {

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Install NixOS in a VM on an Apple Silicon Mac: Step by Step</title>
-<meta name="description" content="Step by step with screenshots: download the NixOS 26.05 graphical installer in Velo Workspaces, install GNOME with a few clicks, then turn on SSH.">
+<meta name="description" content="Step by step with screenshots: download the NixOS 26.11 graphical installer in Velo Workspaces, install GNOME with a few clicks, then turn on SSH.">
 <link rel="canonical" href="https://www.veloworkspaces.com/blog/nixos-vm-mac-install-guide/">
 <link rel="icon" type="image/png" href="/assets/icon.png">
 <link rel="stylesheet" href="/assets/style.css?v=6">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Velo Workspaces">
 <meta property="og:title" content="Install NixOS in a VM on an Apple Silicon Mac: Step by Step">
-<meta property="og:description" content="Step by step with screenshots: download the NixOS 26.05 graphical installer in Velo Workspaces, install GNOME with a few clicks, then turn on SSH.">
+<meta property="og:description" content="Step by step with screenshots: download the NixOS 26.11 graphical installer in Velo Workspaces, install GNOME with a few clicks, then turn on SSH.">
 <meta property="og:url" content="https://www.veloworkspaces.com/blog/nixos-vm-mac-install-guide/">
 <meta property="og:image" content="https://www.veloworkspaces.com/assets/og/nixos-vm-mac-install-guide.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="Install NixOS in a VM on an Apple Silicon Mac">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="article:published_time" content="2026-09-29">
-<meta property="article:modified_time" content="2026-09-29">
+<meta property="article:modified_time" content="2026-12-24">
 <meta property="article:author" content="Gaoliang Luo">
 <script type="application/ld+json">
 {
@@ -30,13 +30,13 @@
       "@type": "BlogPosting",
       "headline": "Install NixOS in a VM on an Apple Silicon Mac: Step by Step",
       "name": "Install NixOS in a VM on an Apple Silicon Mac",
-      "description": "Step by step with screenshots: download the NixOS 26.05 graphical installer in Velo Workspaces, install GNOME with a few clicks, then turn on SSH.",
+      "description": "Step by step with screenshots: download the NixOS 26.11 graphical installer in Velo Workspaces, install GNOME with a few clicks, then turn on SSH.",
       "image": [
         "https://www.veloworkspaces.com/assets/og/nixos-vm-mac-install-guide.jpg",
         "https://www.veloworkspaces.com/assets/blog/guides/nixos/installer.webp"
       ],
       "datePublished": "2026-09-29",
-      "dateModified": "2026-09-29",
+      "dateModified": "2026-12-24",
       "author": {
         "@type": "Person",
         "name": "Gaoliang Luo",
@@ -115,7 +115,7 @@
         <span class="eyebrow">Step-by-step guide</span>
         <h1>Install NixOS in a VM on an Apple Silicon Mac</h1>
         <p class="article-lede">NixOS ships a graphical installer for arm64, and it runs well in a Velo Workspaces VM. This guide goes from the download to a GNOME desktop, then turns on SSH the NixOS way, in configuration.nix.</p>
-        <p class="article-meta">By Gaoliang Luo · Published <time datetime="2026-09-29">September 29, 2026</time><span class="article-readtime">3 min read</span></p>
+        <p class="article-meta">By Gaoliang Luo · Published <time datetime="2026-09-29">September 29, 2026</time> · Updated <time datetime="2026-12-24">December 24, 2026</time><span class="article-readtime">3 min read</span></p>
       </div>
       <figure class="shot article-hero">
         <a class="shot-frame" href="/assets/blog/guides/nixos/installer.webp"><img src="/assets/blog/guides/nixos/installer.webp" width="959" height="622" alt="The NixOS graphical installer welcome screen running in a Velo Workspaces VM" fetchpriority="high"><span class="shot-zoom">Click to enlarge</span></a>
@@ -160,7 +160,7 @@
 
       <section class="guide-step">
       <h2 id="download-the-graphical-installer">Download the graphical installer</h2>
-      <p>Choose <strong>NixOS</strong> and release 26.05. The <strong>Minimal</strong> ISO boots to a console, where you partition the disk and run <code>nixos-install</code> yourself. The <strong>Graphical</strong> one has a point-and-click installer, and it's what this guide uses.</p>
+      <p>Choose <strong>NixOS</strong> and a release: 26.11 is the newest, and 26.05 is still offered (the screenshots here show 26.05). The <strong>Minimal</strong> ISO boots to a console, where you partition the disk and run <code>nixos-install</code> yourself. The <strong>Graphical</strong> one has a point-and-click installer, and it's what this guide uses.</p>
       <figure class="shot">
         <a class="shot-frame" href="/assets/blog/guides/nixos/choose-installer.webp"><img src="/assets/blog/guides/nixos/choose-installer.webp" width="644" height="600" alt="Choose an Installer step with NixOS 26.05 Minimal and Graphical ISOs and the Graphical Download button highlighted" loading="lazy" decoding="async"><span class="shot-zoom">Click to enlarge</span></a>
         <figcaption><span>NixOS 26.05 and 25.05, Minimal or Graphical, from releases.nixos.org.</span></figcaption>

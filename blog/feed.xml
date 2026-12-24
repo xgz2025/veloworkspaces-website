@@ -6,7 +6,7 @@
   <atom:link href="https://www.veloworkspaces.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Guides to running Linux VMs on Apple silicon Macs: cloud images, automatic installs, local AI agents, Rosetta, benchmarks and honest comparisons.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 16 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0000</lastBuildDate>
   <item>
     <title>Why Fedora&#x27;s ARM ISO Won&#x27;t Boot in Apple Virtualization</title>
     <link>https://www.veloworkspaces.com/blog/fedora-arm-iso-wont-boot-apple-virtualization/</link>
@@ -41,6 +41,13 @@
     <guid isPermaLink="true">https://www.veloworkspaces.com/blog/ubuntu-cloud-images-on-mac/</guid>
     <pubDate>Thu, 01 Oct 2026 12:00:00 +0000</pubDate>
     <description>An Ubuntu cloud image on a Mac boots to a 3.5 GB disk and no login. How the cloud-init seed, disk resizing and SSH host keys work, with a script.</description>
+  </item>
+  <item>
+    <title>Install NixOS in a VM on an Apple Silicon Mac: Step by Step</title>
+    <link>https://www.veloworkspaces.com/blog/nixos-vm-mac-install-guide/</link>
+    <guid isPermaLink="true">https://www.veloworkspaces.com/blog/nixos-vm-mac-install-guide/</guid>
+    <pubDate>Tue, 29 Sep 2026 12:00:00 +0000</pubDate>
+    <description>Step by step with screenshots: download the NixOS 26.11 graphical installer in Velo Workspaces, install GNOME with a few clicks, then turn on SSH.</description>
   </item>
   <item>
     <title>Fedora VM on a Mac: Automatic Kickstart Install Walkthrough</title>
@@ -78,13 +85,6 @@
     <description>A walkthrough with screenshots: install Kali&#x27;s arm64 build in Velo Workspaces, turn on SSH, and sign in from the built-in terminal with your Mac&#x27;s key.</description>
   </item>
   <item>
-    <title>Install NixOS in a VM on an Apple Silicon Mac: Step by Step</title>
-    <link>https://www.veloworkspaces.com/blog/nixos-vm-mac-install-guide/</link>
-    <guid isPermaLink="true">https://www.veloworkspaces.com/blog/nixos-vm-mac-install-guide/</guid>
-    <pubDate>Tue, 29 Sep 2026 12:00:00 +0000</pubDate>
-    <description>Step by step with screenshots: download the NixOS 26.05 graphical installer in Velo Workspaces, install GNOME with a few clicks, then turn on SSH.</description>
-  </item>
-  <item>
     <title>What&#x27;s New in Velo Workspaces 1.2: Linux VMs in a Minute</title>
     <link>https://www.veloworkspaces.com/blog/whats-new-in-velo-workspaces-1-2/</link>
     <guid isPermaLink="true">https://www.veloworkspaces.com/blog/whats-new-in-velo-workspaces-1-2/</guid>
@@ -113,11 +113,18 @@
     <description>Move an existing Linux VM to Velo Workspaces: UTM&#x27;s QCOW2 disks import directly since 1.2; Fusion and Parallels disks convert with one qemu-img command.</description>
   </item>
   <item>
+    <title>Best Linux Distro for an Apple Silicon Mac VM in 2026</title>
+    <link>https://www.veloworkspaces.com/blog/best-linux-distro-apple-silicon/</link>
+    <guid isPermaLink="true">https://www.veloworkspaces.com/blog/best-linux-distro-apple-silicon/</guid>
+    <pubDate>Tue, 22 Sep 2026 12:00:00 +0000</pubDate>
+    <description>Ubuntu, Debian, Fedora, Rocky Linux, Arch, Kali or NixOS on an M-series Mac? Which fits your work, and which ones set themselves up in about a minute.</description>
+  </item>
+  <item>
     <title>NixOS on Apple Silicon: Install NixOS in a VM on a Mac</title>
     <link>https://www.veloworkspaces.com/blog/nixos-on-apple-silicon/</link>
     <guid isPermaLink="true">https://www.veloworkspaces.com/blog/nixos-on-apple-silicon/</guid>
     <pubDate>Tue, 22 Sep 2026 12:00:00 +0000</pubDate>
-    <description>Install NixOS 26.05 or 25.05 on an M-series Mac from the official aarch64 ISO, and how configuration.nix and base images fit together in a VM.</description>
+    <description>Install NixOS 26.11 or 26.05 on an M-series Mac from the official aarch64 ISO, and how configuration.nix and base images fit together in a VM.</description>
   </item>
   <item>
     <title>Base Image vs. Snapshot vs. Clone: VM Terms Explained</title>
@@ -202,13 +209,6 @@
     <guid isPermaLink="true">https://www.veloworkspaces.com/blog/why-arm-vms-feel-native/</guid>
     <pubDate>Tue, 22 Sep 2026 12:00:00 +0000</pubDate>
     <description>Why a Linux VM on an M-series Mac doesn&#x27;t feel like a VM: ARM&#x27;s built-in virtualization, cheap traps and interrupts, unified memory, and where it stops.</description>
-  </item>
-  <item>
-    <title>Best Linux Distro for an Apple Silicon Mac VM in 2026</title>
-    <link>https://www.veloworkspaces.com/blog/best-linux-distro-apple-silicon/</link>
-    <guid isPermaLink="true">https://www.veloworkspaces.com/blog/best-linux-distro-apple-silicon/</guid>
-    <pubDate>Tue, 22 Sep 2026 12:00:00 +0000</pubDate>
-    <description>Ubuntu, Debian, Fedora, Rocky Linux, Arch, Kali or NixOS on an M-series Mac? Which fits your work, and which ones set themselves up in about a minute.</description>
   </item>
   <item>
     <title>Rosetta 2 in Linux VMs on Apple Silicon: How It Works</title>
